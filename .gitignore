@@ -1,4 +1,5 @@
- Prerequisites
+#gitignoreで無視するファイルを決める（余計なファイルをリポジトリにはアップロードしない）
+#Prerequisites
 *.d
 
 # Compiled Object files
